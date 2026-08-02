@@ -1,0 +1,5 @@
+First column: wavelength
+First row: biochemical parameter
+Second row Second column: reflectance
+
+sc: scale for continuous wavelet transform
